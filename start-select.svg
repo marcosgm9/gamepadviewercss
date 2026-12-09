@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="67.409px" height="33.206px" viewBox="0 0 67.409 33.206" enable-background="new 0 0 67.409 33.206" xml:space="preserve">
+<defs>
+	<radialGradient id="ss-pressed-grad" cx="50%" cy="45%" r="55%">
+		<stop offset="0%" stop-color="#d4fcff"/>
+		<stop offset="50%" stop-color="#00f0ff"/>
+		<stop offset="100%" stop-color="#008999"/>
+	</radialGradient>
+	<filter id="ss-glow" x="-15%" y="-15%" width="130%" height="130%">
+		<feGaussianBlur stdDeviation="0.9" result="blur"/>
+		<feMerge>
+			<feMergeNode in="blur"/>
+			<feMergeNode in="SourceGraphic"/>
+		</feMerge>
+	</filter>
+</defs>
+<g id="Menu_Pressed">
+	<path fill="url(#ss-pressed-grad)" stroke="#b8fbff" stroke-miterlimit="10" d="M66.909,16.603c0,8.903-7.229,16.103-16.102,16.103
+		c-8.901,0-16.102-7.2-16.102-16.103c0-8.896,7.2-16.103,16.102-16.103C59.681,0.5,66.909,7.707,66.909,16.603z"/>
+	<circle cx="50.807" cy="16.603" r="13.5" fill="none" stroke="#fcee09" stroke-width="0.9" stroke-opacity="0.75" filter="url(#ss-glow)"/>
+	<g>
+		<rect x="43.612" y="11.978" fill="#0b0c15" width="14.361" height="1.552"/>
+		<rect x="43.612" y="15.896" fill="#0b0c15" width="14.361" height="1.552"/>
+		<rect x="43.612" y="19.706" fill="#0b0c15" width="14.361" height="1.532"/>
+	</g>
+</g>
+<g id="Switcher_PRessed">
+	<path fill="url(#ss-pressed-grad)" stroke="#b8fbff" stroke-miterlimit="10" d="M32.706,16.603c0,8.903-7.201,16.103-16.103,16.103
+		c-8.872,0-16.103-7.2-16.103-16.103C0.5,7.707,7.731,0.5,16.603,0.5C25.505,0.5,32.706,7.707,32.706,16.603z"/>
+	<circle cx="16.603" cy="16.603" r="13.5" fill="none" stroke="#fcee09" stroke-width="0.9" stroke-opacity="0.75" filter="url(#ss-glow)"/>
+	<g>
+		<polygon fill="#0b0c15" points="14.087,16.502 11.056,16.502 11.056,12.718 16.528,12.718 16.528,14.039 18.328,14.039 
+			18.328,10.979 9.437,10.979 9.437,18.369 14.087,18.369"/>
+		<path fill="#0b0c15" d="M14.837,14.663v7.584h8.96v-7.584H14.837z M21.998,20.447h-5.47v-3.945h5.47V20.447z"/>
+	</g>
+</g>
+</svg>

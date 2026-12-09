@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="45px" height="45px" viewBox="0 0 45 45" enable-background="new 0 0 45 45" xml:space="preserve">
+<defs>
+	<radialGradient id="quad-active-core" cx="50%" cy="50%" r="60%">
+		<stop offset="0%" stop-color="#e3fff4"/>
+		<stop offset="55%" stop-color="#00ff9d"/>
+		<stop offset="100%" stop-color="#00b36e"/>
+	</radialGradient>
+	<filter id="quad-active-glow" x="-60%" y="-60%" width="220%" height="220%">
+		<feGaussianBlur stdDeviation="2.5" result="blur"/>
+		<feMerge>
+			<feMergeNode in="blur"/>
+			<feMergeNode in="SourceGraphic"/>
+		</feMerge>
+	</filter>
+</defs>
+<g>
+	<!-- Bottom-Left (Inactive) -->
+	<g>
+		<rect x="8.836" y="27.635" fill="#0b0c15" width="8.538" height="8.529"/>
+		<path fill="#3b4259" d="M16.875,28.135v7.529H9.336v-7.529H16.875 M17.875,27.135H8.336v9.529h9.538V27.135L17.875,27.135z"/>
+	</g>
+	<!-- Top-Left (Active Player Indicator - Verde Neón #00ff9d) -->
+	<g filter="url(#quad-active-glow)">
+		<rect x="8.836" y="8.836" fill="url(#quad-active-core)" width="8.538" height="8.538"/>
+		<path fill="#b8ffe3" d="M16.875,9.336v7.538H9.336V9.336H16.875 M17.875,8.336H8.336v9.538h9.538V8.336L17.875,8.336z"/>
+	</g>
+	<!-- Top-Right (Inactive) -->
+	<g>
+		<rect x="27.625" y="8.836" fill="#0b0c15" width="8.538" height="8.538"/>
+		<path fill="#3b4259" d="M35.664,9.336v7.538h-7.538V9.336H35.664 M36.664,8.336h-9.538v9.538h9.538V8.336L36.664,8.336z"/>
+	</g>
+	<!-- Bottom-Right (Inactive) -->
+	<g>
+		<rect x="27.625" y="27.635" fill="#0b0c15" width="8.538" height="8.529"/>
+		<path fill="#3b4259" d="M35.664,28.135v7.529h-7.538v-7.529H35.664 M36.664,27.135h-9.538v9.529h9.538V27.135L36.664,27.135z"/>
+	</g>
+</g>
+</svg>
