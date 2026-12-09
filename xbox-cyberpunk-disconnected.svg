@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 630" width="750" height="630">
+  <defs>
+    <radialGradient id="chassisOff" cx="50%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#171924" />
+      <stop offset="100%" stop-color="#090a0f" />
+    </radialGradient>
+  </defs>
+
+  
+  <path d="M 155 110 Q 375 88 595 110 L 620 145 L 130 145 Z" fill="#08090e" stroke="#3a3f54" stroke-width="2" />
+
+  
+  <path d="M 165 118
+           C 235 102, 515 102, 585 118
+           C 635 130, 672 185, 695 315
+           C 715 430, 710 545, 655 572
+           C 610 592, 560 535, 515 455
+           C 485 405, 455 392, 375 392
+           C 295 392, 265 405, 235 455
+           C 190 535, 140 592, 95 572
+           C 40 545, 35 430, 55 315
+           C 78 185, 115 130, 165 118 Z" fill="url(#chassisOff)" stroke="#3b4259" stroke-width="3" />
+
+  
+  <path d="M 135 155 L 175 265 L 155 475" fill="none" stroke="#3b4259" stroke-width="1.5" stroke-opacity="0.4" />
+  <path d="M 615 155 L 575 265 L 595 475" fill="none" stroke="#3b4259" stroke-width="1.5" stroke-opacity="0.4" />
+
+  
+  <path d="M 275 112 L 475 112 L 450 205 L 300 205 Z" fill="#0b0c12" stroke="#3b4259" stroke-width="1.5" />
+
+  
+  <circle cx="195" cy="255" r="56" fill="#08090e" stroke="#3b4259" stroke-width="2" />
+  <circle cx="462" cy="345" r="56" fill="#08090e" stroke="#3b4259" stroke-width="2" />
+
+  
+  <circle cx="285" cy="345" r="54" fill="#090a10" stroke="#2d3245" stroke-width="1.5" />
+  <circle cx="555" cy="255" r="68" fill="#090a10" stroke="#2d3245" stroke-width="1.5" stroke-dasharray="8 6" />
+
+  
+  <rect x="295" y="362" width="160" height="20" rx="3" fill="#0c0d14" stroke="#ff0055" stroke-width="1" stroke-opacity="0.6" />
+  <text x="375" y="376" fill="#ff0055" opacity="0.75" font-family="monospace" font-size="11" font-weight="bold" letter-spacing="2" text-anchor="middle">
+    NO SIGNAL
+  </text>
+</svg>
