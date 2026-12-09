@@ -9,21 +9,19 @@
   --cp-magenta: #ff0055;
   --cp-yellow: #fcee09;
   --cp-green: #00ff9d;
-  --cp-scale: 0.78;
 }
 
 .controller.custom {
   position: relative;
   width: 600px;
   height: 360px;
-  margin: 0 auto;
+  margin: 16px auto 0 auto;
   overflow: visible;
   background: transparent;
   font-family: 'Segoe UI', Roboto, monospace, sans-serif;
-  transform: translateY(75px) scale(var(--cp-scale));
+  transform: scale(0.65);
   transform-origin: top center;
 }
-
 /* Chasis del mando */
 .controller.custom::before {
   content: "";
