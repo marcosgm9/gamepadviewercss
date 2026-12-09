@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" id="Layer_1" x="0px" y="0px" width="47.393px" height="47.369px" viewBox="0 0 47.393 47.369" enable-background="new 0 0 47.393 47.369" xml:space="preserve"><defs><radialGradient id="abxy-b-pressed" cx="50%" cy="45%" r="55%">
+		<stop offset="0%" stop-color="#ffd1e0" />
+		<stop offset="45%" stop-color="#ff0055" />
+		<stop offset="100%" stop-color="#8f0030" />
+	</radialGradient>
+	<filter id="abxy-glow" x="-15%" y="-15%" width="130%" height="130%">
+		<feGaussianBlur stdDeviation="1.1" result="blur" />
+		<feMerge>
+			<feMergeNode in="blur" />
+			<feMergeNode in="SourceGraphic" />
+		</feMerge>
+	</filter>
+</defs><g transform="translate(-49.394, -49.374)"><g>
+		<g id="B_2_">
+			<path fill="url(#abxy-b-pressed)" d="M73.084,49.374c13.097,0,23.703,10.61,23.703,23.687S86.181,96.743,73.084,96.743     c-13.085,0-23.69-10.606-23.69-23.683S59.999,49.374,73.084,49.374z" />
+			<circle cx="73.09" cy="73.061" r="21.0" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.8" filter="url(#abxy-glow)" />
+		</g>
+		<g enable-background="new">
+			<path fill="#0b0c15" d="M83.288,79.383c0,2.628-0.985,4.783-2.925,6.385c-1.957,1.633-4.47,2.437-7.566,2.437h-9.908V57.904     h9.572c2.898,0,5.194,0.646,6.867,1.884c1.684,1.266,2.523,2.952,2.523,5.089c0,1.646-0.504,3.096-1.5,4.348     c-1.014,1.28-2.322,2.15-3.956,2.67v0.091c2.164,0.274,3.842,1.075,5.069,2.372C82.663,75.684,83.288,77.34,83.288,79.383z      M76.519,65.844c0-1.205-0.454-2.144-1.332-2.795c-0.907-0.649-2.224-0.973-3.979-0.973h-3.277v8.383h3.232     c1.693,0,3.021-0.4,3.955-1.201C76.044,68.458,76.519,67.338,76.519,65.844z M77.953,79.247c0-1.449-0.508-2.585-1.558-3.409     c-1.051-0.814-2.595-1.206-4.674-1.206h-3.79v9.413h4.239c1.801,0,3.212-0.438,4.237-1.308     C77.451,81.881,77.953,80.71,77.953,79.247z" />
+		</g>
+	</g>
+	</g></svg>

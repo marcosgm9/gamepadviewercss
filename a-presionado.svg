@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" id="Layer_1" x="0px" y="0px" width="47.393px" height="47.364px" viewBox="0 0 47.393 47.364" enable-background="new 0 0 47.393 47.364" xml:space="preserve"><defs><radialGradient id="abxy-a-pressed" cx="50%" cy="45%" r="55%">
+		<stop offset="0%" stop-color="#d4ffef" />
+		<stop offset="45%" stop-color="#00ff9d" />
+		<stop offset="100%" stop-color="#00945b" />
+	</radialGradient>
+	<filter id="abxy-glow" x="-15%" y="-15%" width="130%" height="130%">
+		<feGaussianBlur stdDeviation="1.1" result="blur" />
+		<feMerge>
+			<feMergeNode in="blur" />
+			<feMergeNode in="SourceGraphic" />
+		</feMerge>
+	</filter>
+</defs><g transform="translate(0.0, -49.376)"><g>
+		<g id="A_2_">
+			<path fill="url(#abxy-a-pressed)" d="M23.688,49.376c13.1,0,23.705,10.606,23.705,23.682c0,13.077-10.605,23.682-23.705,23.682     C10.606,96.74,0,86.135,0,73.058C0,59.982,10.606,49.376,23.688,49.376z" />
+			<circle cx="23.69" cy="73.058" r="21.0" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.8" filter="url(#abxy-glow)" />
+		</g>
+		<g enable-background="new">
+			<path fill="#0b0c15" d="M32.448,88.211l-2.778-7.663H17.542l-2.645,7.663H9.416l11.467-30.309h5.583l11.512,30.309H32.448z      M23.658,62.455h-0.129c-0.107,0.847-0.238,1.577-0.45,2.174l-4.137,11.679h9.293l-4.163-11.679     C23.94,64.263,23.789,63.539,23.658,62.455z" />
+		</g>
+	</g>
+	</g></svg>

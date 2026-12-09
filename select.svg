@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" id="Layer_1" x="0px" y="0px" width="33.206px" height="33.206px" viewBox="0 0 33.206 33.206" enable-background="new 0 0 33.206 33.206" xml:space="preserve"><g transform="translate(-305.515, -263.763)"><g>
+			<path fill="#0b0c15" stroke="#00f0ff" stroke-width="1.2" stroke-opacity="0.8" stroke-miterlimit="10" d="M338.221,280.366c0,8.902-7.201,16.103-16.103,16.103     c-8.872,0-16.103-7.201-16.103-16.103c0-8.896,7.231-16.103,16.103-16.103C331.02,264.264,338.221,271.471,338.221,280.366z" />
+			<g>
+				<polygon fill="#00f0ff" fill-opacity="0.85" points="319.602,280.266 316.571,280.266 316.571,276.481 322.043,276.481 322.043,277.802       323.843,277.802 323.843,274.743 314.952,274.743 314.952,282.132 319.602,282.132" />
+				<path fill="#00f0ff" fill-opacity="0.85" d="M320.353,278.427v7.584h8.96v-7.584H320.353z M327.513,284.21h-5.47v-3.945h5.47V284.21z" />
+			</g>
+		</g>
+	</g></svg>

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" id="Layer_1" x="0px" y="0px" width="88.934px" height="121.795px" viewBox="0 0 88.934 121.795" enable-background="new 0 0 88.934 121.795" xml:space="preserve"><defs><linearGradient id="cp-trigger-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+		<stop offset="0%" stop-color="#191b2e" />
+		<stop offset="65%" stop-color="#0e101c" />
+		<stop offset="100%" stop-color="#080910" />
+	</linearGradient>
+	</defs><g transform="translate(88.934, 0) scale(-1, 1) translate(-151.281, 0)"><g>
+			<path fill="url(#cp-trigger-dark)" stroke="#ff0055" stroke-width="1" stroke-opacity="0.55" d="M200.996,5.466c0.401-0.319,0.805-0.618,1.211-0.899l2.322,109.995l-53.248,7.234     C163.348,4.974,194.24,10.762,200.996,5.466z" />
+			<path fill="url(#cp-trigger-dark)" stroke="#ff0055" stroke-width="1.2" stroke-opacity="0.7" d="M228.022,0.142c10.833,0.403,12.069,11.439,12.193,15.19v1.227c0,0-2.901,40.716,0,93.094     c-9.926,2.289-38.539,5.298-38.539,5.298s-0.051-20.914-0.68-50.596c-0.811-37.501,1.211-59.788,1.211-59.788     C208.624,0.091,215.773-0.307,228.022,0.142z" />
+			<line x1="210" y1="36" x2="232" y2="36" stroke="#ff0055" stroke-width="1.5" stroke-opacity="0.5" />
+			<line x1="214" y1="48" x2="232" y2="48" stroke="#ff0055" stroke-width="1.5" stroke-opacity="0.35" />
+			<line x1="218" y1="60" x2="232" y2="60" stroke="#ff0055" stroke-width="1.5" stroke-opacity="0.25" />
+		</g>
+	</g></svg>
