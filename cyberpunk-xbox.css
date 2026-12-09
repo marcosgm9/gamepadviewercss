@@ -1,5 +1,5 @@
 /* =========================================================
-   SKIN CYBERPUNK - XBOX CONTROLLER (BETA GPV FIT)
+   SKIN CYBERPUNK - SOBRE CLASES REALES DE XBOX (GPV)
    ========================================================= */
 
 :root {
@@ -11,342 +11,90 @@
   --cp-green: #00ff9d;
 }
 
-.controller.custom {
-  position: relative;
-  width: 600px;
-  height: 360px;
-  margin: 16px auto 0 auto;
-  overflow: visible;
-  background: transparent;
-  font-family: 'Segoe UI', Roboto, monospace, sans-serif;
-  transform: scale(0.65);
-  transform-origin: top center;
-}
-/* Chasis del mando */
-.controller.custom::before {
-  content: "";
-  position: absolute;
-  top: 52px;
-  left: 60px;
-  width: 480px;
-  height: 265px;
-  background: radial-gradient(circle at 50% 35%, #1a1d36 0%, var(--cp-bg) 75%);
-  border: 2px solid var(--cp-cyan);
-  border-radius: 105px 105px 140px 140px;
-  box-shadow:
-    0 0 18px rgba(0, 240, 255, 0.25),
-    inset 0 0 24px rgba(255, 0, 85, 0.2);
-  clip-path: polygon(
-    12% 0%, 88% 0%, 100% 25%, 94% 92%, 76% 100%,
-    63% 74%, 37% 74%, 24% 100%, 6% 92%, 0% 25%
-  );
-  z-index: 0;
+/* Chasis y estética general del mando Xbox */
+.controller.xbox {
+  background-color: transparent;
+  filter: drop-shadow(0 0 14px rgba(0, 240, 255, 0.22));
 }
 
-/* HUD central */
-.controller.custom::after {
-  content: "SYS // X-INPUT // 2077";
-  position: absolute;
-  top: 205px;
-  left: 50%;
-  transform: translateX(-50%);
-  font-size: 9px;
-  letter-spacing: 2px;
-  color: var(--cp-cyan);
-  opacity: 0.7;
-  text-shadow: 0 0 6px var(--cp-cyan);
-  z-index: 1;
+/* Aplica tono oscuro y borde neón a las capas base del mando */
+.controller.xbox .abxy .button,
+.controller.xbox .dpad .face,
+.controller.xbox .bumper,
+.controller.xbox .arrows .back,
+.controller.xbox .arrows .start,
+.controller.xbox .meta {
+  background-color: var(--cp-panel);
+  border-color: var(--cp-cyan);
+  box-shadow: 0 0 8px rgba(0, 240, 255, 0.3);
+  transition: transform 0.05s ease, box-shadow 0.05s ease, background-color 0.05s ease;
 }
 
-/* Gatillos (LT / RT) */
-.custom .triggers {
-  position: absolute;
-  top: 8px;
-  left: 96px;
-  width: 408px;
-  height: 28px;
-  z-index: 2;
-}
-
-.custom .trigger {
-  position: absolute;
-  width: 88px;
-  height: 22px;
-  background: var(--cp-panel);
-  border: 2px solid var(--cp-magenta);
-  border-radius: 5px;
-  box-shadow: 0 0 8px rgba(255, 0, 85, 0.3);
-  overflow: hidden;
-}
-
-.custom .trigger.left { left: 0; }
-.custom .trigger.right { right: 0; }
-
-.custom .trigger .button {
-  width: 100%;
-  height: 100%;
-  background: linear-gradient(90deg, var(--cp-magenta), var(--cp-yellow));
-  box-shadow: 0 0 12px var(--cp-magenta);
-  transform-origin: bottom;
-}
-
-/* Bumpers (LB / RB) */
-.custom .bumpers {
-  position: absolute;
-  top: 34px;
-  left: 92px;
-  width: 416px;
-  height: 18px;
-  z-index: 3;
-}
-
-.custom .bumper {
-  position: absolute;
-  width: 100px;
-  height: 15px;
-  background: var(--cp-panel);
-  border: 2px solid var(--cp-cyan);
-  border-radius: 4px;
-  transition: 0.06s ease;
-}
-
-.custom .bumper.left { left: 0; transform: skewX(-15deg); }
-.custom .bumper.right { right: 0; transform: skewX(15deg); }
-
-.custom .bumper.pressed {
-  background: var(--cp-cyan);
-  box-shadow: 0 0 14px var(--cp-cyan);
-}
-
-/* Botones centrales */
-.custom .arrows {
-  position: absolute;
-  top: 132px;
-  left: 244px;
-  width: 112px;
-  height: 24px;
-  z-index: 3;
-}
-
-.custom .back,
-.custom .start {
-  position: absolute;
-  width: 22px;
-  height: 22px;
-  background: var(--cp-panel);
-  border: 2px solid var(--cp-cyan);
-  border-radius: 50%;
-  transition: 0.06s ease;
-}
-
-.custom .back { left: 8px; }
-.custom .start { right: 8px; }
-
-.custom .back.pressed,
-.custom .start.pressed {
-  background: var(--cp-yellow);
+/* Colores neón en ABXY */
+.controller.xbox .abxy .y {
   border-color: var(--cp-yellow);
-  box-shadow: 0 0 12px var(--cp-yellow);
-}
-
-.custom .meta {
-  position: absolute;
-  top: 86px;
-  left: 282px;
-  width: 36px;
-  height: 36px;
-  background: var(--cp-bg);
-  border: 2px solid var(--cp-yellow);
-  border-radius: 50%;
-  box-shadow: 0 0 10px rgba(252, 238, 9, 0.4);
-  z-index: 3;
-}
-
-.custom .meta::after {
-  content: "X";
-  position: absolute;
-  inset: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
   color: var(--cp-yellow);
-  font-weight: 900;
-  font-size: 16px;
+}
+.controller.xbox .abxy .x {
+  border-color: var(--cp-cyan);
+  color: var(--cp-cyan);
+}
+.controller.xbox .abxy .b {
+  border-color: var(--cp-magenta);
+  color: var(--cp-magenta);
+}
+.controller.xbox .abxy .a {
+  border-color: var(--cp-green);
+  color: var(--cp-green);
 }
 
-.custom .meta.pressed {
-  background: var(--cp-yellow);
-  box-shadow: 0 0 20px var(--cp-yellow);
-}
-.custom .meta.pressed::after {
+/* Estados pulsados ABXY */
+.controller.xbox .abxy .y.pressed {
+  background-color: var(--cp-yellow);
   color: var(--cp-bg);
+  box-shadow: 0 0 18px var(--cp-yellow);
 }
-
-/* ABXY */
-.custom .abxy {
-  position: absolute;
-  top: 100px;
-  left: 404px;
-  width: 112px;
-  height: 112px;
-  z-index: 3;
-}
-
-.custom .button {
-  position: absolute;
-  width: 32px;
-  height: 32px;
-  border-radius: 50%;
-  background: var(--cp-panel);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-weight: 800;
-  font-size: 13px;
-  transition: transform 0.05s ease, box-shadow 0.05s ease, background 0.05s ease;
-}
-
-.custom .button.y { top: 0; left: 40px; border: 2px solid var(--cp-yellow); color: var(--cp-yellow); }
-.custom .button.x { top: 40px; left: 0; border: 2px solid var(--cp-cyan); color: var(--cp-cyan); }
-.custom .button.b { top: 40px; right: 0; border: 2px solid var(--cp-magenta); color: var(--cp-magenta); }
-.custom .button.a { bottom: 0; left: 40px; border: 2px solid var(--cp-green); color: var(--cp-green); }
-
-.custom .button.y::after { content: "Y"; }
-.custom .button.x::after { content: "X"; }
-.custom .button.b::after { content: "B"; }
-.custom .button.a::after { content: "A"; }
-
-.custom .button.y.pressed {
-  background: var(--cp-yellow);
+.controller.xbox .abxy .x.pressed {
+  background-color: var(--cp-cyan);
   color: var(--cp-bg);
-  box-shadow: 0 0 16px var(--cp-yellow);
-  transform: scale(0.92);
+  box-shadow: 0 0 18px var(--cp-cyan);
 }
-.custom .button.x.pressed {
-  background: var(--cp-cyan);
+.controller.xbox .abxy .b.pressed {
+  background-color: var(--cp-magenta);
+  color: #ffffff;
+  box-shadow: 0 0 18px var(--cp-magenta);
+}
+.controller.xbox .abxy .a.pressed {
+  background-color: var(--cp-green);
   color: var(--cp-bg);
-  box-shadow: 0 0 16px var(--cp-cyan);
-  transform: scale(0.92);
-}
-.custom .button.b.pressed {
-  background: var(--cp-magenta);
-  color: #fff;
-  box-shadow: 0 0 16px var(--cp-magenta);
-  transform: scale(0.92);
-}
-.custom .button.a.pressed {
-  background: var(--cp-green);
-  color: var(--cp-bg);
-  box-shadow: 0 0 16px var(--cp-green);
-  transform: scale(0.92);
-}
-
-/* Joysticks */
-.custom .sticks {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 600px;
-  height: 360px;
-  z-index: 3;
-}
-
-.custom .stick.left {
-  position: absolute;
-  top: 124px;
-  left: 116px;
-  width: 58px;
-  height: 58px;
-  border-radius: 50%;
-  background: radial-gradient(circle, #232747 30%, #0d0f1d 100%);
-  border: 2px solid var(--cp-cyan);
-  box-shadow: 0 0 12px rgba(0, 240, 255, 0.45);
-}
-
-.custom .stick.right {
-  position: absolute;
-  top: 192px;
-  left: 340px;
-  width: 58px;
-  height: 58px;
-  border-radius: 50%;
-  background: radial-gradient(circle, #232747 30%, #0d0f1d 100%);
-  border: 2px solid var(--cp-magenta);
-  box-shadow: 0 0 12px rgba(255, 0, 85, 0.45);
-}
-
-.custom .stick.left.pressed {
-  background: var(--cp-cyan);
-  box-shadow: 0 0 22px var(--cp-cyan);
-}
-
-.custom .stick.right.pressed {
-  background: var(--cp-magenta);
-  box-shadow: 0 0 22px var(--cp-magenta);
+  box-shadow: 0 0 18px var(--cp-green);
 }
 
 /* Cruceta (D-Pad) */
-.custom .dpad {
-  position: absolute;
-  top: 186px;
-  left: 188px;
-  width: 88px;
-  height: 88px;
-  z-index: 3;
+.controller.xbox .dpad .face {
+  border-color: var(--cp-cyan);
 }
-
-.custom .face {
-  position: absolute;
-  background: var(--cp-panel);
-  border: 2px solid var(--cp-cyan);
-  transition: 0.05s ease;
-}
-
-.custom .face.up {
-  top: 0;
-  left: 30px;
-  width: 28px;
-  height: 30px;
-  border-radius: 4px 4px 0 0;
-}
-
-.custom .face.down {
-  bottom: 0;
-  left: 30px;
-  width: 28px;
-  height: 30px;
-  border-radius: 0 0 4px 4px;
-}
-
-.custom .face.left {
-  top: 30px;
-  left: 0;
-  width: 30px;
-  height: 28px;
-  border-radius: 4px 0 0 4px;
-}
-
-.custom .face.right {
-  top: 30px;
-  right: 0;
-  width: 30px;
-  height: 28px;
-  border-radius: 0 4px 4px 0;
-}
-
-.custom .dpad::after {
-  content: "";
-  position: absolute;
-  top: 30px;
-  left: 30px;
-  width: 28px;
-  height: 28px;
-  background: var(--cp-bg);
-}
-
-.custom .face.pressed {
-  background: var(--cp-magenta);
+.controller.xbox .dpad .face.pressed {
+  background-color: var(--cp-magenta);
   border-color: var(--cp-yellow);
-  box-shadow: 0 0 14px var(--cp-magenta);
-  z-index: 4;
+  box-shadow: 0 0 15px var(--cp-magenta);
+}
+
+/* Sticks analógicos */
+.controller.xbox .stick {
+  border-color: var(--cp-cyan);
+  box-shadow: 0 0 12px rgba(0, 240, 255, 0.35);
+}
+.controller.xbox .stick.pressed {
+  border-color: var(--cp-magenta);
+  box-shadow: 0 0 20px var(--cp-magenta);
+}
+
+/* Bumpers y botones centrales */
+.controller.xbox .bumper.pressed,
+.controller.xbox .arrows .back.pressed,
+.controller.xbox .arrows .start.pressed,
+.controller.xbox .meta.pressed {
+  background-color: var(--cp-cyan);
+  box-shadow: 0 0 18px var(--cp-cyan);
 }
