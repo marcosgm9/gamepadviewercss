@@ -1,5 +1,5 @@
 /* =========================================================
-   SKIN CYBERPUNK - XBOX CONTROLLER (COMPACT FIT)
+   SKIN CYBERPUNK - XBOX CONTROLLER (CENTERED & NO CLIP)
    ========================================================= */
 
 :root {
@@ -9,32 +9,36 @@
   --cp-magenta: #ff0055;
   --cp-yellow: #fcee09;
   --cp-green: #00ff9d;
+  --cp-scale: 0.9;
 }
 
+/* Lienzo exterior y centrado del mando */
 .controller.custom {
   position: relative;
-  width: 600px;
-  height: 340px;
+  width: 800px;
+  height: 480px;
   margin: 0 auto;
   overflow: visible;
   background: transparent;
   font-family: 'Segoe UI', Roboto, monospace, sans-serif;
+  transform: scale(var(--cp-scale));
+  transform-origin: center center;
 }
 
-/* Chasis del mando escalado al contenedor de 600x340 */
+/* Chasis del mando con margen superior para gatillos y bumpers */
 .controller.custom::before {
   content: "";
   position: absolute;
-  top: 32px;
-  left: 60px;
-  width: 480px;
-  height: 270px;
+  top: 78px;
+  left: 100px;
+  width: 600px;
+  height: 345px;
   background: radial-gradient(circle at 50% 35%, #1a1d36 0%, var(--cp-bg) 75%);
   border: 2px solid var(--cp-cyan);
-  border-radius: 105px 105px 140px 140px;
+  border-radius: 130px 130px 175px 175px;
   box-shadow:
-    0 0 18px rgba(0, 240, 255, 0.25),
-    inset 0 0 24px rgba(255, 0, 85, 0.2);
+    0 0 22px rgba(0, 240, 255, 0.25),
+    inset 0 0 30px rgba(255, 0, 85, 0.2);
   clip-path: polygon(
     12% 0%, 88% 0%, 100% 25%, 94% 92%, 76% 100%,
     63% 74%, 37% 74%, 24% 100%, 6% 92%, 0% 25%
@@ -46,35 +50,37 @@
 .controller.custom::after {
   content: "SYS // X-INPUT // 2077";
   position: absolute;
-  top: 195px;
+  top: 285px;
   left: 50%;
   transform: translateX(-50%);
-  font-size: 9px;
-  letter-spacing: 2px;
+  font-size: 11px;
+  letter-spacing: 3px;
   color: var(--cp-cyan);
   opacity: 0.7;
   text-shadow: 0 0 6px var(--cp-cyan);
   z-index: 1;
 }
 
-/* Gatillos (LT / RT) */
+/* =========================================================
+   GATILLOS (LT / RT) Y BUMPERS (LB / RB)
+   ========================================================= */
 .custom .triggers {
   position: absolute;
-  top: 4px;
-  left: 96px;
-  width: 408px;
-  height: 30px;
+  top: 12px;
+  left: 145px;
+  width: 510px;
+  height: 42px;
   z-index: 2;
 }
 
 .custom .trigger {
   position: absolute;
-  width: 88px;
-  height: 24px;
+  width: 110px;
+  height: 32px;
   background: var(--cp-panel);
   border: 2px solid var(--cp-magenta);
-  border-radius: 5px;
-  box-shadow: 0 0 8px rgba(255, 0, 85, 0.3);
+  border-radius: 6px;
+  box-shadow: 0 0 10px rgba(255, 0, 85, 0.3);
   overflow: hidden;
 }
 
@@ -85,24 +91,23 @@
   width: 100%;
   height: 100%;
   background: linear-gradient(90deg, var(--cp-magenta), var(--cp-yellow));
-  box-shadow: 0 0 12px var(--cp-magenta);
+  box-shadow: 0 0 15px var(--cp-magenta);
   transform-origin: bottom;
 }
 
-/* Bumpers (LB / RB) */
 .custom .bumpers {
   position: absolute;
-  top: 30px;
-  left: 92px;
-  width: 416px;
-  height: 20px;
+  top: 50px;
+  left: 140px;
+  width: 520px;
+  height: 26px;
   z-index: 3;
 }
 
 .custom .bumper {
   position: absolute;
-  width: 100px;
-  height: 16px;
+  width: 125px;
+  height: 20px;
   background: var(--cp-panel);
   border: 2px solid var(--cp-cyan);
   border-radius: 4px;
@@ -114,50 +119,52 @@
 
 .custom .bumper.pressed {
   background: var(--cp-cyan);
-  box-shadow: 0 0 14px var(--cp-cyan);
+  box-shadow: 0 0 18px var(--cp-cyan);
 }
 
-/* Botones centrales */
+/* =========================================================
+   BOTONES CENTRALES (VIEW / MENU / XBOX GUIDE)
+   ========================================================= */
 .custom .arrows {
   position: absolute;
-  top: 118px;
-  left: 244px;
-  width: 112px;
-  height: 26px;
+  top: 185px;
+  left: 330px;
+  width: 140px;
+  height: 32px;
   z-index: 3;
 }
 
 .custom .back,
 .custom .start {
   position: absolute;
-  width: 22px;
-  height: 22px;
+  width: 28px;
+  height: 28px;
   background: var(--cp-panel);
   border: 2px solid var(--cp-cyan);
   border-radius: 50%;
   transition: 0.06s ease;
 }
 
-.custom .back { left: 8px; }
-.custom .start { right: 8px; }
+.custom .back { left: 10px; }
+.custom .start { right: 10px; }
 
 .custom .back.pressed,
 .custom .start.pressed {
   background: var(--cp-yellow);
   border-color: var(--cp-yellow);
-  box-shadow: 0 0 12px var(--cp-yellow);
+  box-shadow: 0 0 15px var(--cp-yellow);
 }
 
 .custom .meta {
   position: absolute;
-  top: 72px;
-  left: 282px;
-  width: 36px;
-  height: 36px;
+  top: 125px;
+  left: 378px;
+  width: 44px;
+  height: 44px;
   background: var(--cp-bg);
   border: 2px solid var(--cp-yellow);
   border-radius: 50%;
-  box-shadow: 0 0 10px rgba(252, 238, 9, 0.4);
+  box-shadow: 0 0 12px rgba(252, 238, 9, 0.4);
   z-index: 3;
 }
 
@@ -170,45 +177,47 @@
   justify-content: center;
   color: var(--cp-yellow);
   font-weight: 900;
-  font-size: 16px;
+  font-size: 20px;
 }
 
 .custom .meta.pressed {
   background: var(--cp-yellow);
-  box-shadow: 0 0 20px var(--cp-yellow);
+  box-shadow: 0 0 25px var(--cp-yellow);
 }
 .custom .meta.pressed::after {
   color: var(--cp-bg);
 }
 
-/* ABXY */
+/* =========================================================
+   BOTONES ABXY
+   ========================================================= */
 .custom .abxy {
   position: absolute;
-  top: 90px;
-  left: 404px;
-  width: 112px;
-  height: 112px;
+  top: 145px;
+  left: 530px;
+  width: 140px;
+  height: 140px;
   z-index: 3;
 }
 
 .custom .button {
   position: absolute;
-  width: 32px;
-  height: 32px;
+  width: 40px;
+  height: 40px;
   border-radius: 50%;
   background: var(--cp-panel);
   display: flex;
   align-items: center;
   justify-content: center;
   font-weight: 800;
-  font-size: 13px;
+  font-size: 16px;
   transition: transform 0.05s ease, box-shadow 0.05s ease, background 0.05s ease;
 }
 
-.custom .button.y { top: 0; left: 40px; border: 2px solid var(--cp-yellow); color: var(--cp-yellow); }
-.custom .button.x { top: 40px; left: 0; border: 2px solid var(--cp-cyan); color: var(--cp-cyan); }
-.custom .button.b { top: 40px; right: 0; border: 2px solid var(--cp-magenta); color: var(--cp-magenta); }
-.custom .button.a { bottom: 0; left: 40px; border: 2px solid var(--cp-green); color: var(--cp-green); }
+.custom .button.y { top: 0; left: 50px; border: 2px solid var(--cp-yellow); color: var(--cp-yellow); }
+.custom .button.x { top: 50px; left: 0; border: 2px solid var(--cp-cyan); color: var(--cp-cyan); }
+.custom .button.b { top: 50px; right: 0; border: 2px solid var(--cp-magenta); color: var(--cp-magenta); }
+.custom .button.a { bottom: 0; left: 50px; border: 2px solid var(--cp-green); color: var(--cp-green); }
 
 .custom .button.y::after { content: "Y"; }
 .custom .button.x::after { content: "X"; }
@@ -218,79 +227,83 @@
 .custom .button.y.pressed {
   background: var(--cp-yellow);
   color: var(--cp-bg);
-  box-shadow: 0 0 16px var(--cp-yellow);
+  box-shadow: 0 0 20px var(--cp-yellow);
   transform: scale(0.92);
 }
 .custom .button.x.pressed {
   background: var(--cp-cyan);
   color: var(--cp-bg);
-  box-shadow: 0 0 16px var(--cp-cyan);
+  box-shadow: 0 0 20px var(--cp-cyan);
   transform: scale(0.92);
 }
 .custom .button.b.pressed {
   background: var(--cp-magenta);
   color: #fff;
-  box-shadow: 0 0 16px var(--cp-magenta);
+  box-shadow: 0 0 20px var(--cp-magenta);
   transform: scale(0.92);
 }
 .custom .button.a.pressed {
   background: var(--cp-green);
   color: var(--cp-bg);
-  box-shadow: 0 0 16px var(--cp-green);
+  box-shadow: 0 0 20px var(--cp-green);
   transform: scale(0.92);
 }
 
-/* Joysticks */
+/* =========================================================
+   JOYSTICKS ANALÓGICOS (LS / RS)
+   ========================================================= */
 .custom .sticks {
   position: absolute;
   top: 0;
   left: 0;
-  width: 600px;
-  height: 340px;
+  width: 800px;
+  height: 480px;
   z-index: 3;
 }
 
 .custom .stick.left {
   position: absolute;
-  top: 112px;
-  left: 116px;
-  width: 58px;
-  height: 58px;
+  top: 175px;
+  left: 170px;
+  width: 72px;
+  height: 72px;
   border-radius: 50%;
   background: radial-gradient(circle, #232747 30%, #0d0f1d 100%);
-  border: 2px solid var(--cp-cyan);
-  box-shadow: 0 0 12px rgba(0, 240, 255, 0.45);
+  border: 3px solid var(--cp-cyan);
+  box-shadow: 0 0 15px rgba(0, 240, 255, 0.45);
 }
 
 .custom .stick.right {
   position: absolute;
-  top: 180px;
-  left: 340px;
-  width: 58px;
-  height: 58px;
+  top: 260px;
+  left: 450px;
+  width: 72px;
+  height: 72px;
   border-radius: 50%;
   background: radial-gradient(circle, #232747 30%, #0d0f1d 100%);
-  border: 2px solid var(--cp-magenta);
-  box-shadow: 0 0 12px rgba(255, 0, 85, 0.45);
+  border: 3px solid var(--cp-magenta);
+  box-shadow: 0 0 15px rgba(255, 0, 85, 0.45);
 }
 
 .custom .stick.left.pressed {
   background: var(--cp-cyan);
-  box-shadow: 0 0 22px var(--cp-cyan);
+  box-shadow: 0 0 28px var(--cp-cyan);
 }
 
 .custom .stick.right.pressed {
   background: var(--cp-magenta);
-  box-shadow: 0 0 22px var(--cp-magenta);
+  box-shadow: 0 0 28px var(--cp-magenta);
 }
 
-/* Cruceta (D-Pad) */
+/* =========================================================
+   CRUCETA (D-PAD)
+   ========================================================= */
 .custom .dpad {
   position: absolute;
-  top: 175px;
-  left: 188px;
-  width: 88px;
-  height: 88px;
+  top: 255px;
+  left: 260px;
+  width: 110px;
+  height: 110px;
   z-index: 3;
 }
 
@@ -303,49 +316,49 @@
 
 .custom .face.up {
   top: 0;
-  left: 30px;
-  width: 28px;
-  height: 30px;
+  left: 38px;
+  width: 34px;
+  height: 38px;
   border-radius: 4px 4px 0 0;
 }
 
 .custom .face.down {
   bottom: 0;
-  left: 30px;
-  width: 28px;
-  height: 30px;
+  left: 38px;
+  width: 34px;
+  height: 38px;
   border-radius: 0 0 4px 4px;
 }
 
 .custom .face.left {
-  top: 30px;
+  top: 38px;
   left: 0;
-  width: 30px;
-  height: 28px;
+  width: 38px;
+  height: 34px;
   border-radius: 4px 0 0 4px;
 }
 
 .custom .face.right {
-  top: 30px;
+  top: 38px;
   right: 0;
-  width: 30px;
-  height: 28px;
+  width: 38px;
+  height: 34px;
   border-radius: 0 4px 4px 0;
 }
 
 .custom .dpad::after {
   content: "";
   position: absolute;
-  top: 30px;
-  left: 30px;
-  width: 28px;
-  height: 28px;
+  top: 38px;
+  left: 38px;
+  width: 34px;
+  height: 34px;
   background: var(--cp-bg);
 }
 
 .custom .face.pressed {
   background: var(--cp-magenta);
   border-color: var(--cp-yellow);
-  box-shadow: 0 0 14px var(--cp-magenta);
+  box-shadow: 0 0 16px var(--cp-magenta);
   z-index: 4;
 }
