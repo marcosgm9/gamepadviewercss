@@ -1,5 +1,5 @@
 /* =========================================================
-   SKIN CYBERPUNK - XBOX CONTROLLER (GPV PANEL FIT)
+   SKIN CYBERPUNK - XBOX CONTROLLER (BETA GPV FIT)
    ========================================================= */
 
 :root {
@@ -9,16 +9,19 @@
   --cp-magenta: #ff0055;
   --cp-yellow: #fcee09;
   --cp-green: #00ff9d;
+  --cp-scale: 0.78;
 }
 
 .controller.custom {
   position: relative;
-  width: 560px;
+  width: 600px;
   height: 360px;
-  margin: 40px auto 0 auto;
+  margin: 0 auto;
   overflow: visible;
   background: transparent;
   font-family: 'Segoe UI', Roboto, monospace, sans-serif;
+  transform: translateY(75px) scale(var(--cp-scale));
+  transform-origin: top center;
 }
 
 /* Chasis del mando */
@@ -26,12 +29,12 @@
   content: "";
   position: absolute;
   top: 52px;
-  left: 55px;
-  width: 450px;
-  height: 255px;
+  left: 60px;
+  width: 480px;
+  height: 265px;
   background: radial-gradient(circle at 50% 35%, #1a1d36 0%, var(--cp-bg) 75%);
   border: 2px solid var(--cp-cyan);
-  border-radius: 95px 95px 130px 130px;
+  border-radius: 105px 105px 140px 140px;
   box-shadow:
     0 0 18px rgba(0, 240, 255, 0.25),
     inset 0 0 24px rgba(255, 0, 85, 0.2);
@@ -60,16 +63,16 @@
 /* Gatillos (LT / RT) */
 .custom .triggers {
   position: absolute;
-  top: 10px;
-  left: 88px;
-  width: 384px;
+  top: 8px;
+  left: 96px;
+  width: 408px;
   height: 28px;
   z-index: 2;
 }
 
 .custom .trigger {
   position: absolute;
-  width: 82px;
+  width: 88px;
   height: 22px;
   background: var(--cp-panel);
   border: 2px solid var(--cp-magenta);
@@ -92,16 +95,16 @@
 /* Bumpers (LB / RB) */
 .custom .bumpers {
   position: absolute;
-  top: 36px;
-  left: 84px;
-  width: 392px;
+  top: 34px;
+  left: 92px;
+  width: 416px;
   height: 18px;
   z-index: 3;
 }
 
 .custom .bumper {
   position: absolute;
-  width: 94px;
+  width: 100px;
   height: 15px;
   background: var(--cp-panel);
   border: 2px solid var(--cp-cyan);
@@ -121,8 +124,8 @@
 .custom .arrows {
   position: absolute;
   top: 132px;
-  left: 228px;
-  width: 104px;
+  left: 244px;
+  width: 112px;
   height: 24px;
   z-index: 3;
 }
@@ -130,8 +133,8 @@
 .custom .back,
 .custom .start {
   position: absolute;
-  width: 20px;
-  height: 20px;
+  width: 22px;
+  height: 22px;
   background: var(--cp-panel);
   border: 2px solid var(--cp-cyan);
   border-radius: 50%;
@@ -150,10 +153,10 @@
 
 .custom .meta {
   position: absolute;
-  top: 88px;
-  left: 263px;
-  width: 34px;
-  height: 34px;
+  top: 86px;
+  left: 282px;
+  width: 36px;
+  height: 36px;
   background: var(--cp-bg);
   border: 2px solid var(--cp-yellow);
   border-radius: 50%;
@@ -170,7 +173,7 @@
   justify-content: center;
   color: var(--cp-yellow);
   font-weight: 900;
-  font-size: 15px;
+  font-size: 16px;
 }
 
 .custom .meta.pressed {
@@ -184,31 +187,31 @@
 /* ABXY */
 .custom .abxy {
   position: absolute;
-  top: 102px;
-  left: 378px;
-  width: 104px;
-  height: 104px;
+  top: 100px;
+  left: 404px;
+  width: 112px;
+  height: 112px;
   z-index: 3;
 }
 
 .custom .button {
   position: absolute;
-  width: 30px;
-  height: 30px;
+  width: 32px;
+  height: 32px;
   border-radius: 50%;
   background: var(--cp-panel);
   display: flex;
   align-items: center;
   justify-content: center;
   font-weight: 800;
-  font-size: 12px;
+  font-size: 13px;
   transition: transform 0.05s ease, box-shadow 0.05s ease, background 0.05s ease;
 }
 
-.custom .button.y { top: 0; left: 37px; border: 2px solid var(--cp-yellow); color: var(--cp-yellow); }
-.custom .button.x { top: 37px; left: 0; border: 2px solid var(--cp-cyan); color: var(--cp-cyan); }
-.custom .button.b { top: 37px; right: 0; border: 2px solid var(--cp-magenta); color: var(--cp-magenta); }
-.custom .button.a { bottom: 0; left: 37px; border: 2px solid var(--cp-green); color: var(--cp-green); }
+.custom .button.y { top: 0; left: 40px; border: 2px solid var(--cp-yellow); color: var(--cp-yellow); }
+.custom .button.x { top: 40px; left: 0; border: 2px solid var(--cp-cyan); color: var(--cp-cyan); }
+.custom .button.b { top: 40px; right: 0; border: 2px solid var(--cp-magenta); color: var(--cp-magenta); }
+.custom .button.a { bottom: 0; left: 40px; border: 2px solid var(--cp-green); color: var(--cp-green); }
 
 .custom .button.y::after { content: "Y"; }
 .custom .button.x::after { content: "X"; }
@@ -245,7 +248,7 @@
   position: absolute;
   top: 0;
   left: 0;
-  width: 560px;
+  width: 600px;
   height: 360px;
   z-index: 3;
 }
@@ -253,9 +256,9 @@
 .custom .stick.left {
   position: absolute;
   top: 124px;
-  left: 108px;
-  width: 54px;
-  height: 54px;
+  left: 116px;
+  width: 58px;
+  height: 58px;
   border-radius: 50%;
   background: radial-gradient(circle, #232747 30%, #0d0f1d 100%);
   border: 2px solid var(--cp-cyan);
@@ -264,10 +267,10 @@
 
 .custom .stick.right {
   position: absolute;
-  top: 188px;
-  left: 318px;
-  width: 54px;
-  height: 54px;
+  top: 192px;
+  left: 340px;
+  width: 58px;
+  height: 58px;
   border-radius: 50%;
   background: radial-gradient(circle, #232747 30%, #0d0f1d 100%);
   border: 2px solid var(--cp-magenta);
@@ -287,10 +290,10 @@
 /* Cruceta (D-Pad) */
 .custom .dpad {
   position: absolute;
-  top: 182px;
-  left: 176px;
-  width: 82px;
-  height: 82px;
+  top: 186px;
+  left: 188px;
+  width: 88px;
+  height: 88px;
   z-index: 3;
 }
 
@@ -303,43 +306,43 @@
 
 .custom .face.up {
   top: 0;
-  left: 28px;
-  width: 26px;
-  height: 28px;
+  left: 30px;
+  width: 28px;
+  height: 30px;
   border-radius: 4px 4px 0 0;
 }
 
 .custom .face.down {
   bottom: 0;
-  left: 28px;
-  width: 26px;
-  height: 28px;
+  left: 30px;
+  width: 28px;
+  height: 30px;
   border-radius: 0 0 4px 4px;
 }
 
 .custom .face.left {
-  top: 28px;
+  top: 30px;
   left: 0;
-  width: 28px;
-  height: 26px;
+  width: 30px;
+  height: 28px;
   border-radius: 4px 0 0 4px;
 }
 
 .custom .face.right {
-  top: 28px;
+  top: 30px;
   right: 0;
-  width: 28px;
-  height: 26px;
+  width: 30px;
+  height: 28px;
   border-radius: 0 4px 4px 0;
 }
 
 .custom .dpad::after {
   content: "";
   position: absolute;
-  top: 28px;
-  left: 28px;
-  width: 26px;
-  height: 26px;
+  top: 30px;
+  left: 30px;
+  width: 28px;
+  height: 28px;
   background: var(--cp-bg);
 }
 
