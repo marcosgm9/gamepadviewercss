@@ -1,0 +1,369 @@
+/* =========================================================
+   SKIN CYBERPUNK - XBOX CONTROLLER (GAMEPAD VIEWER)
+   ========================================================= */
+
+:root {
+  --cp-bg: #0b0c15;
+  --cp-panel: #141627;
+  --cp-cyan: #00f0ff;
+  --cp-magenta: #ff0055;
+  --cp-yellow: #fcee09;
+  --cp-text: #e0f7fa;
+  --cp-border: rgba(0, 240, 255, 0.35);
+}
+
+/* Contenedor principal */
+.controller.custom {
+  position: relative;
+  width: 750px;
+  height: 520px;
+  background: transparent;
+  font-family: 'Segoe UI', Roboto, monospace, sans-serif;
+}
+
+/* Silueta / Chasis del mando */
+.controller.custom::before {
+  content: "";
+  position: absolute;
+  top: 70px;
+  left: 75px;
+  width: 600px;
+  height: 360px;
+  background: radial-gradient(circle at 50% 35%, #1a1d36 0%, var(--cp-bg) 75%);
+  border: 2px solid var(--cp-cyan);
+  border-radius: 130px 130px 175px 175px;
+  box-shadow:
+    0 0 22px rgba(0, 240, 255, 0.25),
+    inset 0 0 30px rgba(255, 0, 85, 0.2);
+  clip-path: polygon(
+    12% 0%, 88% 0%, 100% 25%, 94% 92%, 76% 100%,
+    63% 74%, 37% 74%, 24% 100%, 6% 92%, 0% 25%
+  );
+  z-index: 0;
+}
+
+/* Detalle decorativo HUD central */
+.controller.custom::after {
+  content: "SYS // X-INPUT // 2077";
+  position: absolute;
+  top: 285px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: var(--cp-cyan);
+  opacity: 0.65;
+  text-shadow: 0 0 6px var(--cp-cyan);
+  z-index: 1;
+}
+
+/* =========================================================
+   GATILLOS (LT / RT) Y BUMPERS (LB / RB)
+   ========================================================= */
+.custom .triggers {
+  position: absolute;
+  top: 15px;
+  left: 120px;
+  width: 510px;
+  height: 50px;
+  z-index: 2;
+}
+
+.custom .trigger {
+  position: absolute;
+  width: 110px;
+  height: 36px;
+  background: var(--cp-panel);
+  border: 2px solid var(--cp-magenta);
+  border-radius: 6px;
+  box-shadow: 0 0 10px rgba(255, 0, 85, 0.3);
+  overflow: hidden;
+}
+
+.custom .trigger.left { left: 0; }
+.custom .trigger.right { right: 0; }
+
+/* Barra de recorrido analógico del gatillo */
+.custom .trigger .button {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, var(--cp-magenta), var(--cp-yellow));
+  box-shadow: 0 0 15px var(--cp-magenta);
+  transform-origin: bottom;
+}
+
+.custom .bumpers {
+  position: absolute;
+  top: 62px;
+  left: 115px;
+  width: 520px;
+  height: 28px;
+  z-index: 3;
+}
+
+.custom .bumper {
+  position: absolute;
+  width: 125px;
+  height: 22px;
+  background: var(--cp-panel);
+  border: 2px solid var(--cp-cyan);
+  border-radius: 4px;
+  transition: 0.06s ease;
+}
+
+.custom .bumper.left { left: 0; transform: skewX(-15deg); }
+.custom .bumper.right { right: 0; transform: skewX(15deg); }
+
+.custom .bumper.pressed {
+  background: var(--cp-cyan);
+  box-shadow: 0 0 18px var(--cp-cyan);
+}
+
+/* =========================================================
+   BOTONES CENTRALES (VIEW / MENU / XBOX GUIDE)
+   ========================================================= */
+.custom .arrows {
+  position: absolute;
+  top: 185px;
+  left: 305px;
+  width: 140px;
+  height: 35px;
+  z-index: 3;
+}
+
+.custom .back,
+.custom .start {
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  background: var(--cp-panel);
+  border: 2px solid var(--cp-cyan);
+  border-radius: 50%;
+  transition: 0.06s ease;
+}
+
+.custom .back { left: 10px; }
+.custom .start { right: 10px; }
+
+.custom .back.pressed,
+.custom .start.pressed {
+  background: var(--cp-yellow);
+  border-color: var(--cp-yellow);
+  box-shadow: 0 0 15px var(--cp-yellow);
+}
+
+/* Botón Guía Xbox central */
+.custom .meta {
+  position: absolute;
+  top: 122px;
+  left: 353px;
+  width: 44px;
+  height: 44px;
+  background: var(--cp-bg);
+  border: 2px solid var(--cp-yellow);
+  border-radius: 50%;
+  box-shadow: 0 0 12px rgba(252, 238, 9, 0.4);
+  z-index: 3;
+}
+
+.custom .meta::after {
+  content: "X";
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--cp-yellow);
+  font-weight: 900;
+  font-size: 20px;
+}
+
+.custom .meta.pressed {
+  background: var(--cp-yellow);
+  box-shadow: 0 0 25px var(--cp-yellow);
+}
+.custom .meta.pressed::after {
+  color: var(--cp-bg);
+}
+
+/* =========================================================
+   BOTONES ABXY
+   ========================================================= */
+.custom .abxy {
+  position: absolute;
+  top: 145px;
+  left: 505px;
+  width: 140px;
+  height: 140px;
+  z-index: 3;
+}
+
+.custom .button {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--cp-panel);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 16px;
+  transition: transform 0.05s ease, box-shadow 0.05s ease, background 0.05s ease;
+}
+
+/* Posiciones en diamante */
+.custom .button.y { top: 0; left: 50px; border: 2px solid var(--cp-yellow); color: var(--cp-yellow); }
+.custom .button.x { top: 50px; left: 0; border: 2px solid var(--cp-cyan); color: var(--cp-cyan); }
+.custom .button.b { top: 50px; right: 0; border: 2px solid var(--cp-magenta); color: var(--cp-magenta); }
+.custom .button.a { bottom: 0; left: 50px; border: 2px solid #00ff9d; color: #00ff9d; }
+
+/* Etiquetas de letras */
+.custom .button.y::after { content: "Y"; }
+.custom .button.x::after { content: "X"; }
+.custom .button.b::after { content: "B"; }
+.custom .button.a::after { content: "A"; }
+
+/* Estados pulsados ABXY */
+.custom .button.y.pressed {
+  background: var(--cp-yellow);
+  color: var(--cp-bg);
+  box-shadow: 0 0 20px var(--cp-yellow);
+  transform: scale(0.92);
+}
+.custom .button.x.pressed {
+  background: var(--cp-cyan);
+  color: var(--cp-bg);
+  box-shadow: 0 0 20px var(--cp-cyan);
+  transform: scale(0.92);
+}
+.custom .button.b.pressed {
+  background: var(--cp-magenta);
+  color: #fff;
+  box-shadow: 0 0 20px var(--cp-magenta);
+  transform: scale(0.92);
+}
+.custom .button.a.pressed {
+  background: #00ff9d;
+  color: var(--cp-bg);
+  box-shadow: 0 0 20px #00ff9d;
+  transform: scale(0.92);
+}
+
+/* =========================================================
+   JOYSTICKS ANALÓGICOS (LS / RS)
+   ========================================================= */
+.custom .sticks {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 750px;
+  height: 520px;
+  z-index: 3;
+}
+
+/* Base del stick izquierdo (asimétrico tipo Xbox) */
+.custom .stick.left {
+  position: absolute;
+  top: 175px;
+  left: 145px;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #232747 30%, #0d0f1d 100%);
+  border: 3px solid var(--cp-cyan);
+  box-shadow: 0 0 15px rgba(0, 240, 255, 0.45);
+}
+
+/* Base del stick derecho */
+.custom .stick.right {
+  position: absolute;
+  top: 265px;
+  left: 425px;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #232747 30%, #0d0f1d 100%);
+  border: 3px solid var(--cp-magenta);
+  box-shadow: 0 0 15px rgba(255, 0, 85, 0.45);
+}
+
+/* Clic en el stick (L3 / R3) */
+.custom .stick.left.pressed {
+  background: var(--cp-cyan);
+  box-shadow: 0 0 28px var(--cp-cyan);
+}
+
+.custom .stick.right.pressed {
+  background: var(--cp-magenta);
+  box-shadow: 0 0 28px var(--cp-magenta);
+}
+
+/* =========================================================
+   CRUCETA (D-PAD)
+   ========================================================= */
+.custom .dpad {
+  position: absolute;
+  top: 260px;
+  left: 235px;
+  width: 110px;
+  height: 110px;
+  z-index: 3;
+}
+
+.custom .face {
+  position: absolute;
+  background: var(--cp-panel);
+  border: 2px solid var(--cp-cyan);
+  transition: 0.05s ease;
+}
+
+.custom .face.up {
+  top: 0;
+  left: 38px;
+  width: 34px;
+  height: 38px;
+  border-radius: 4px 4px 0 0;
+}
+
+.custom .face.down {
+  bottom: 0;
+  left: 38px;
+  width: 34px;
+  height: 38px;
+  border-radius: 0 0 4px 4px;
+}
+
+.custom .face.left {
+  top: 38px;
+  left: 0;
+  width: 38px;
+  height: 34px;
+  border-radius: 4px 0 0 4px;
+}
+
+.custom .face.right {
+  top: 38px;
+  right: 0;
+  width: 38px;
+  height: 34px;
+  border-radius: 0 4px 4px 0;
+}
+
+/* Centro decorativo de la cruceta */
+.custom .dpad::after {
+  content: "";
+  position: absolute;
+  top: 38px;
+  left: 38px;
+  width: 34px;
+  height: 34px;
+  background: var(--cp-bg);
+}
+
+.custom .face.pressed {
+  background: var(--cp-magenta);
+  border-color: var(--cp-yellow);
+  box-shadow: 0 0 16px var(--cp-magenta);
+  z-index: 4;
+}
